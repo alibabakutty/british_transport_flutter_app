@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514853975661",
+    "project_id": "british-transport-app",
+    "storage_bucket": "british-transport-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514853975661:android:b3da6ea12d988236663164",
+        "android_client_info": {
+          "package_name": "com.example.british_transport_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHP42ffrk_8buh5bDEUWCNJvY2wDieNnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
